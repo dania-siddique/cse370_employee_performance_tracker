@@ -2,7 +2,7 @@
 
 A web app for managing a small company's employees: records, daily attendance, salary payments, and projects. It turns that data into a **performance leaderboard**.
 
-This is a **CSE370 (Database Systems)** project at BRAC University. It is written in plain PHP and MySQL/MariaDB and runs on XAMPP.
+This is a **CSE370 (Database Systems)** project. It is written in plain PHP and MySQL/MariaDB and runs on XAMPP.
 
 ---
 
